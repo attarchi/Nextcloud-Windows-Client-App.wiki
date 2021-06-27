@@ -1,1 +1,5 @@
-Welcome to the Nextcloud-Windows-Client-App wiki!
+Donate to this address to support :
+
+BTC address:
+zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz
+
